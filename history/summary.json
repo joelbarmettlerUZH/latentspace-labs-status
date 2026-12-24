@@ -13,7 +13,7 @@
     "time": 212,
     "timeDay": 171,
     "timeWeek": 176,
-    "timeMonth": 195,
+    "timeMonth": 193,
     "timeYear": 212,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 478,
     "timeDay": 513,
     "timeWeek": 521,
-    "timeMonth": 474,
+    "timeMonth": 477,
     "timeYear": 478,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 206,
     "timeDay": 190,
     "timeWeek": 172,
-    "timeMonth": 179,
+    "timeMonth": 182,
     "timeYear": 206,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 954,
     "timeDay": 893,
     "timeWeek": 1142,
-    "timeMonth": 958,
+    "timeMonth": 966,
     "timeYear": 954,
     "dailyMinutesDown": {}
   },
@@ -94,21 +94,21 @@
     "url": "https://souverana.ch/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/souverana.ch.ico",
     "slug": "souverana-api",
-    "status": "down",
-    "uptime": "98.87%",
-    "uptimeDay": "95.71%",
-    "uptimeWeek": "99.39%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "98.87%",
-    "time": 563,
-    "timeDay": 370,
-    "timeWeek": 595,
+    "status": "up",
+    "uptime": "98.45%",
+    "uptimeDay": "70.61%",
+    "uptimeWeek": "95.80%",
+    "uptimeMonth": "99.03%",
+    "uptimeYear": "98.45%",
+    "time": 561,
+    "timeDay": 421,
+    "timeWeek": 580,
     "timeMonth": 560,
-    "timeYear": 563,
+    "timeYear": 561,
     "dailyMinutesDown": {
       "2026-11-04": 498,
       "2026-11-07": 413,
-      "2026-12-24": 62
+      "2026-12-24": 423
     }
   },
   {
@@ -125,7 +125,7 @@
     "time": 698,
     "timeDay": 720,
     "timeWeek": 722,
-    "timeMonth": 706,
+    "timeMonth": 713,
     "timeYear": 698,
     "dailyMinutesDown": {}
   },
@@ -143,7 +143,7 @@
     "time": 389,
     "timeDay": 395,
     "timeWeek": 425,
-    "timeMonth": 393,
+    "timeMonth": 392,
     "timeYear": 389,
     "dailyMinutesDown": {}
   },
@@ -161,7 +161,7 @@
     "time": 185,
     "timeDay": 334,
     "timeWeek": 178,
-    "timeMonth": 174,
+    "timeMonth": 176,
     "timeYear": 185,
     "dailyMinutesDown": {}
   },
@@ -179,7 +179,7 @@
     "time": 961,
     "timeDay": 2843,
     "timeWeek": 2801,
-    "timeMonth": 1248,
+    "timeMonth": 1270,
     "timeYear": 961,
     "dailyMinutesDown": {}
   },
@@ -197,7 +197,7 @@
     "time": 415,
     "timeDay": 411,
     "timeWeek": 475,
-    "timeMonth": 413,
+    "timeMonth": 414,
     "timeYear": 415,
     "dailyMinutesDown": {}
   },
@@ -215,7 +215,7 @@
     "time": 690,
     "timeDay": 516,
     "timeWeek": 753,
-    "timeMonth": 705,
+    "timeMonth": 712,
     "timeYear": 690,
     "dailyMinutesDown": {}
   }
