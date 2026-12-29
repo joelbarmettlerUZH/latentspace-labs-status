@@ -23,18 +23,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/mcp.slidev-mcp.org.ico",
     "slug": "slidev-mcp-server",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.96%",
+    "uptimeDay": "97.49%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.96%",
     "time": 477,
     "timeDay": 0,
     "timeWeek": 497,
     "timeMonth": 481,
     "timeYear": 477,
     "dailyMinutesDown": {
-      "2026-12-29": 0
+      "2026-12-29": 36
     }
   },
   {
